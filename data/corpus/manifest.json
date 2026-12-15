@@ -1,0 +1,247 @@
+{
+  "snapshot": "2026-12-15T00:00:00.000Z",
+  "since": "2024-12-15T00:00:00.000Z",
+  "rule": "For each of TypeScript, Python, Go, Rust, Java: GitHub's most-starred repositories in that language (not forks, not archived), taken in order, keeping the first 4 with at least 300 pull requests merged in the 2 years before the snapshot, not counting pull requests opened by bots.",
+  "repos": [
+    {
+      "name": "morluto/rea",
+      "language": "TypeScript",
+      "stars": 500033,
+      "merged": 10435,
+      "bots": 67,
+      "file": "morluto__rea.csv"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "language": "TypeScript",
+      "stars": 460258,
+      "merged": 6321,
+      "bots": 346,
+      "file": "freeCodeCamp__freeCodeCamp.csv"
+    },
+    {
+      "name": "openclaw/openclaw",
+      "language": "TypeScript",
+      "stars": 396204,
+      "merged": 77194,
+      "bots": 8752,
+      "file": "openclaw__openclaw.csv"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "language": "TypeScript",
+      "stars": 373850,
+      "merged": 947,
+      "bots": 668,
+      "file": "nilbuild__developer-roadmap.csv"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "language": "Python",
+      "stars": 504948,
+      "merged": 1437,
+      "bots": 7,
+      "file": "public-apis__public-apis.csv"
+    },
+    {
+      "name": "EbookFoundation/free-programming-books",
+      "language": "Python",
+      "stars": 403812,
+      "merged": 843,
+      "bots": 21,
+      "file": "EbookFoundation__free-programming-books.csv"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 272585,
+      "merged": 26215,
+      "bots": 434,
+      "file": "NousResearch__hermes-agent.csv"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "language": "Python",
+      "stars": 226815,
+      "merged": 704,
+      "bots": 87,
+      "file": "TheAlgorithms__Python.csv"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "language": "Go",
+      "stars": 199682,
+      "merged": 797,
+      "bots": 8,
+      "file": "avelino__awesome-go.csv"
+    },
+    {
+      "name": "ollama/ollama",
+      "language": "Go",
+      "stars": 190223,
+      "merged": 2052,
+      "bots": 1,
+      "file": "ollama__ollama.csv"
+    },
+    {
+      "name": "kubernetes/kubernetes",
+      "language": "Go",
+      "stars": 127694,
+      "merged": 6991,
+      "bots": 0,
+      "file": "kubernetes__kubernetes.csv"
+    },
+    {
+      "name": "microsoft/TypeScript",
+      "language": "Go",
+      "stars": 112050,
+      "merged": 918,
+      "bots": 153,
+      "file": "microsoft__TypeScript.csv"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "language": "Rust",
+      "stars": 233204,
+      "merged": 13338,
+      "bots": 1254,
+      "file": "anomalyco__opencode.csv"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "language": "Rust",
+      "stars": 194469,
+      "merged": 408,
+      "bots": 0,
+      "file": "ultraworkers__claw-code.csv"
+    },
+    {
+      "name": "farion1231/cc-switch",
+      "language": "Rust",
+      "stars": 161470,
+      "merged": 1233,
+      "bots": 9,
+      "file": "farion1231__cc-switch.csv"
+    },
+    {
+      "name": "openai/codex",
+      "language": "Rust",
+      "stars": 138585,
+      "merged": 8069,
+      "bots": 7283,
+      "file": "openai__codex.csv"
+    },
+    {
+      "name": "spring-projects/spring-boot",
+      "language": "Java",
+      "stars": 81906,
+      "merged": 378,
+      "bots": 53,
+      "file": "spring-projects__spring-boot.csv"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "language": "Java",
+      "stars": 79515,
+      "merged": 32384,
+      "bots": 1361,
+      "file": "elastic__elasticsearch.csv"
+    },
+    {
+      "name": "TheAlgorithms/Java",
+      "language": "Java",
+      "stars": 67486,
+      "merged": 519,
+      "bots": 194,
+      "file": "TheAlgorithms__Java.csv"
+    },
+    {
+      "name": "dbeaver/dbeaver",
+      "language": "Java",
+      "stars": 52708,
+      "merged": 3145,
+      "bots": 1,
+      "file": "dbeaver__dbeaver.csv"
+    }
+  ],
+  "skipped": [
+    {
+      "name": "donnemartin/system-design-primer",
+      "language": "Python",
+      "stars": 380417,
+      "reason": "11 merged pull requests, below 300"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "language": "Python",
+      "stars": 340209,
+      "reason": "226 merged pull requests, below 300"
+    },
+    {
+      "name": "practical-tutorials/project-based-learning",
+      "language": "Python",
+      "stars": 291555,
+      "reason": "12 merged pull requests, below 300"
+    },
+    {
+      "name": "golang/go",
+      "language": "Go",
+      "stars": 138257,
+      "reason": "0 merged pull requests, below 300"
+    },
+    {
+      "name": "JuliusBrussee/caveman",
+      "language": "Go",
+      "stars": 126838,
+      "reason": "200 merged pull requests, below 300"
+    },
+    {
+      "name": "NationalSecurityAgency/ghidra",
+      "language": "Java",
+      "stars": 103106,
+      "reason": "204 merged pull requests, below 300"
+    },
+    {
+      "name": "iluwatar/java-design-patterns",
+      "language": "Java",
+      "stars": 94908,
+      "reason": "64 merged pull requests, below 300"
+    },
+    {
+      "name": "macrozheng/mall",
+      "language": "Java",
+      "stars": 85113,
+      "reason": "0 merged pull requests, below 300"
+    },
+    {
+      "name": "doocs/advanced-java",
+      "language": "Java",
+      "stars": 79201,
+      "reason": "17 merged pull requests, below 300"
+    },
+    {
+      "name": "MisterBooo/LeetCodeAnimation",
+      "language": "Java",
+      "stars": 76709,
+      "reason": "0 merged pull requests, below 300"
+    },
+    {
+      "name": "termux/termux-app",
+      "language": "Java",
+      "stars": 67090,
+      "reason": "20 merged pull requests, below 300"
+    },
+    {
+      "name": "kdn251/interviews",
+      "language": "Java",
+      "stars": 65566,
+      "reason": "0 merged pull requests, below 300"
+    },
+    {
+      "name": "spring-projects/spring-framework",
+      "language": "Java",
+      "stars": 60361,
+      "reason": "236 merged pull requests, below 300"
+    }
+  ]
+}

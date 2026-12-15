@@ -1,0 +1,21 @@
+# The CLI in a container, for running it without Node installed. Put input files in ./work and
+# reports appear there too:
+#   docker compose run --rm forecast --input work/items.csv --remaining 40 --html work/report.html
+# With no arguments it forecasts the bundled example. GITHUB_TOKEN (from .env) is passed through for
+# the `github` and `corpus fetch` commands.
+services:
+  forecast:
+    build: .
+    environment:
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    volumes:
+      - ./work:/data/work
+    command:
+      [
+        '--input',
+        '/app/examples/team.csv',
+        '--as-of',
+        '2026-12-01',
+        '--html',
+        'work/example-report.html',
+      ]

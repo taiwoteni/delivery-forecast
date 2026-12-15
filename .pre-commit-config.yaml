@@ -1,0 +1,21 @@
+# Install once with: pre-commit install
+# Versions checked 2026-12-15. Update with: pre-commit autoupdate
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      - id: gitleaks
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+      - id: end-of-file-fixer
+      - id: check-yaml
+        args: [--allow-multiple-documents] # pnpm-lock.yaml holds two documents
+      - id: check-merge-conflict
+      - id: check-added-large-files
+        args: [--maxkb=1024]
+        # The corpus snapshot is data on purpose: one CSV of timestamps per repository, a few MB at most.
+        exclude: ^data/corpus/
+      - id: detect-private-key

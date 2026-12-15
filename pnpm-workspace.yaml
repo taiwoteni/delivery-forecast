@@ -1,0 +1,2 @@
+# Dependencies allowed to run install scripts. None need to: the only runtime dependency is Zod.
+allowBuilds: {}
